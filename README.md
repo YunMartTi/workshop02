@@ -1,4 +1,13 @@
-# Workshop2 
+# Portada
+
+### Estudiante: Yunior Martínez Tinoco
+### Curso: Aplicaciones Web Utilizando Software Libre
+### Taller: Workshop02
+### Fecha de entrega: 08/06/2026
+### Docente: Misael Matamoros Soto
+
+---
+# Desarrollo
 
 ## Configuracion inicial de Git.
 
@@ -119,7 +128,7 @@ Se deshabilito el sitio por defecto con el siguiente comando
 
 `sudo a2dissite 000-default.conf`
 
-# Despliegue del segundo sitio web ---------------------
+# Despliegue del segundo sitio web 
 
 - A nuestro segundo sitio web le asignamos el siguiente nombre de dominio:
 
@@ -178,20 +187,3 @@ Se deshabilito el sitio por defecto con el siguiente comando
 - Captura del navegador mostrando el segundo sitio funcionando.
 
   ![Segundo sitio web de prueba funcionando](images/misitio-funcionando.png)
-
-## Evidencias mínimas obligatorias
-### El entregable deberá demostrar claramente que el estudiante logró:
-
-Configurar Git correctamente.
-Crear y compartir el directorio sites con Vagrant.
-Clonar el repositorio del sitio lospatitos.com.
-Instalar Apache, MariaDB/MySQL y PHP.
-Habilitar los módulos requeridos de Apache.
-Configurar y habilitar el virtual host de lospatitos.com.
-Acceder correctamente a http://lospatitos.com.
-Crear un segundo sitio web.
-Configurar un segundo virtual host.
-Acceder correctamente al segundo sitio desde el navegador.
-Documentar todo el proceso en Markdown.
-Convertir el documento Markdown a PDF.
-Incluir el repositorio Git del trabajo realizado.
